@@ -1,0 +1,34 @@
+========================================
+RESTART FLASK SERVER SEKARANG!
+========================================
+
+LANGKAH-LANGKAH:
+
+1. Di terminal Flask:
+   Tekan: Ctrl + C
+
+2. Jalankan lagi:
+   python app.py
+
+3. Lihat output, seharusnya ada:
+   ✓ idx_to_class keys: ['0', '1', '2', '3', '4']
+   ✓ Sample mapping: 0 -> freshapples
+
+4. Buka browser:
+   http://127.0.0.1:5000
+
+5. Upload gambar dan test!
+
+========================================
+YANG SUDAH DIPERBAIKI:
+========================================
+
+✅ Auto-rebuild idx_to_class jika corrupt
+✅ Triple fallback untuk class mapping
+✅ Detailed debug information
+✅ Better error messages
+
+========================================
+
+RESTART SEKARANG DAN TEST LAGI!
+

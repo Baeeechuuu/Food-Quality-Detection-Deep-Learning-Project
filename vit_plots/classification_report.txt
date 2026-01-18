@@ -1,0 +1,27 @@
+CLASSIFICATION REPORT
+============================================================
+
+                   precision    recall  f1-score   support
+
+      freshapples     0.9700    1.0000    0.9848       485
+      freshbanana     0.9980    0.9960    0.9970       494
+ freshbittergroud     0.9559    1.0000    0.9774        65
+    freshcapsicum     1.0000    0.9848    0.9924       198
+    freshcucumber     0.7155    0.8384    0.7721        99
+        freshokra     0.8542    0.6457    0.7354       127
+     freshoranges     1.0000    0.9556    0.9773       293
+      freshpotato     0.7843    0.7477    0.7656       107
+      freshtomato     0.9786    0.9812    0.9799       372
+     rottenapples     0.9695    0.9785    0.9740       650
+     rottenbanana     0.9734    0.9966    0.9848       587
+rottenbittergroud     1.0000    0.9859    0.9929        71
+   rottencapsicum     1.0000    1.0000    1.0000       180
+   rottencucumber     0.6863    0.8333    0.7527        84
+       rottenokra     0.9000    0.5294    0.6667        68
+    rottenoranges     0.9582    0.9342    0.9460       319
+     rottenpotato     0.7513    0.8875    0.8138       160
+     rottentomato     0.9972    0.9616    0.9791       365
+
+         accuracy                         0.9515      4724
+        macro avg     0.9162    0.9031    0.9051      4724
+     weighted avg     0.9537    0.9515    0.9510      4724
